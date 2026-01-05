@@ -6,12 +6,11 @@ services:
     env_file: [ .env ]
     ports: [ 40565:25565 ]
     networks: [ minecraft ]
-    volumes:
-      - ./config/data:/data
-      - ./config/world:/world
+    volumes: [ ./config/data:/data ]
     tty: true
     stdin_open: true
 
 networks:
   minecraft:
     name: minecraft
+
