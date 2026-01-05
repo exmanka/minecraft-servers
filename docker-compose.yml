@@ -1,0 +1,27 @@
+version: '3.9'
+
+services:
+  app-minecraft:
+    image: itzg/minecraft-server
+    container_name: minecraft-container
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - 60321:25565
+    networks:
+      - appnet
+    volumes:
+      - minecraft:/data
+      - ./world:/world
+    tty: true
+    stdin_open: true
+
+networks:
+  appnet:
+    name: app-net
+    driver: bridge
+
+volumes:
+  minecraft:
+    name: minecraft-volume
