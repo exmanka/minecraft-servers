@@ -1,0 +1,15 @@
+{
+	id: "4ac675f7-eb36-379c-971f-c7302b16acf6"
+	type: "player"
+	player_name: "Y0gu4t"
+	ranks: { }
+	properties: {
+		"ftbteams:display_name": "Y0gu4t"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF9B59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

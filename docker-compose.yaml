@@ -1,0 +1,20 @@
+services:
+  minecraft:
+    image: itzg/minecraft-server:java17
+    container_name: minecraft
+    restart: no
+    env_file:
+      - .env_mc
+    ports:
+      - 60321:25565
+    networks:
+      - minecraft
+    volumes:
+      - ${MC_HOME}/data:/data
+      - ${MC_HOME}/world:/world
+    tty: true
+    stdin_open: true
+
+networks:
+  minecraft:
+    name: minecraft

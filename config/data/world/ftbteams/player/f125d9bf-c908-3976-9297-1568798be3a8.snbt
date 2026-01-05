@@ -1,0 +1,15 @@
+{
+	id: "f125d9bf-c908-3976-9297-1568798be3a8"
+	type: "player"
+	player_name: "EXmanka"
+	ranks: { }
+	properties: {
+		"ftbteams:display_name": "EXmanka"
+		"ftbteams:description": ""
+		"ftbteams:color": "#63FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

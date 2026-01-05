@@ -1,0 +1,17 @@
+{
+	id: "5ac353b6-3137-413f-b79c-8b95b6c48f98"
+	type: "party"
+	owner: "4ac675f7-eb36-379c-971f-c7302b16acf6"
+	ranks: {
+		4ac675f7-eb36-379c-971f-c7302b16acf6: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Y0gu4t"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF59D7"
+		"ftbteams:free_to_join": 1b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [{ from: "00000000-0000-0000-0000-000000000000", date: 1732377917045L, text: "{\"color\":\"yellow\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"Y0gu4t\"}]}" }]
+	extra: { }
+}

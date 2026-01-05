@@ -1,0 +1,17 @@
+{
+	id: "cf736b45-7428-4322-a79d-25ebbd2cc237"
+	type: "party"
+	owner: "f125d9bf-c908-3976-9297-1568798be3a8"
+	ranks: {
+		f125d9bf-c908-3976-9297-1568798be3a8: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "EXmanka's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59D7FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [{ from: "00000000-0000-0000-0000-000000000000", date: 1732377967304L, text: "{\"color\":\"yellow\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"EXmanka\"}]}" }]
+	extra: { }
+}
