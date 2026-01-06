@@ -1,17 +1,17 @@
-name: minecraft-servers
+name: minecraft-template
 
 services:
-  minecraft:
+  minecraft-template:
     image: itzg/minecraft-server:java17
-    container_name: minecraft
+    container_name: minecraft-template
     restart: unless-stopped
     env_file: [ .env ]
     ports: [ 40565:25565 ]
-    networks: [ minecraft ]
+    networks: [ minecraft-template ]
     volumes: [ ./data:/data ]
     tty: true
     stdin_open: true
 
 networks:
-  minecraft:
-    name: minecraft
+  minecraft-template:
+    name: minecraft-template
