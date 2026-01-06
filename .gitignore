@@ -1,2 +1,2 @@
-!.gitkeep
-config/data/logs/
+*.log
+*.log.*
