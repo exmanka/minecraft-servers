@@ -1,16 +1,17 @@
+name: minecraft-prominence-ii
+
 services:
-  minecraft:
+  minecraft-prominence-ii:
     image: itzg/minecraft-server:java17
-    container_name: minecraft
+    container_name: minecraft-prominence-ii
     restart: unless-stopped
     env_file: [ .env ]
     ports: [ 40565:25565 ]
-    networks: [ minecraft ]
+    networks: [ minecraft-prominence-ii ]
     volumes: [ ./data:/data ]
     tty: true
     stdin_open: true
 
 networks:
-  minecraft:
-    name: minecraft
-
+  minecraft-prominence-ii:
+    name: minecraft-prominence-ii
