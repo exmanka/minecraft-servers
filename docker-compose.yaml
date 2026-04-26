@@ -1,17 +1,19 @@
-name: minecraft-template
+name: minecraft-dit
 
 services:
-  minecraft-template:
+  minecraft-dit:
     image: itzg/minecraft-server:java17
-    container_name: minecraft-template
+    container_name: minecraft-dit
     restart: unless-stopped
     env_file: [ .env ]
-    ports: [ 40565:25565 ]
-    networks: [ minecraft-template ]
-    volumes: [ ./data:/data ]
+    ports: [ 25565:25565 ]
+    networks: [ minecraft-dit ]
+    volumes:
+      - ./data:/data
+      - ./mods:/mods:ro
     tty: true
     stdin_open: true
 
 networks:
-  minecraft-template:
-    name: minecraft-template
+  minecraft-dit:
+    name: minecraft-dit
